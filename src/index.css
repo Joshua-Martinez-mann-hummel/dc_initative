@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Tailwind v4 uses the @import "tailwindcss"; directive.
+  
+  Your theme configuration from tailwind.config.js is automatically 
+  picked up by the Vite plugin, so you don't need @tailwind base/components/utilities.
+  
+  If you have custom CSS to add, you can put it below.
+  For example, accessing your theme variables:
+*/
+
+:root {
+  /* Example: referencing your custom colors if needed in vanilla CSS */
+  /* --color-primary-500: theme('colors.primary.500'); */
+}
+
+@theme {
+  /* You can also extend the theme directly here in CSS in v4, 
+    but since you have a tailwind.config.js, you can keep using that!
+  */
+}
